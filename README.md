@@ -1,33 +1,33 @@
 # CiMaps
-#Nombre y descripción del proyecto.
+Nombre y descripción del proyecto.
 CiMaps
 Aplicacion de planeacion de rutas optimas y realidad aumentada dentro del campus otay 
 
-#Problemática 
+Problemática 
 
 El problema que trataremos en el proyecto es la desorientación en el campus otay de UABC, hemos detectado que hay alumnos con poco conocimiento del campus (principalmente de nuevo ingreso), que suelen tener problemas para encontrar un edificio ajeno a su facultad o incluso dentro de ella, también personas no pertenecientes a la universidad que necesitan acudir a algún trámite, conferencia o actividad. Actualmente existen soluciones a la problemática, las facultades proporcionan un croquis del campus y hay un mapeado en google maps, estas soluciones ayudan a entender principalmente como están distribuidas las facultades pero no son suficientes ya que están desactualizadas y no cuentan con la información  precisa que necesitamos como alumnos y en general a toda aquella persona que tenga que ubicarse dentro del campus.  
 Esta problemática genera retrasos y pérdida de citas importantes, por ello es importante buscar una solución que realmente funcione, como construir un sistema transparente y que siempre esté actualizado.
 
-#Objetivo
+Objetivo
 El objetivo de este proyecto será desarrollar un sistema de visualización en realidad aumentada del campus otay, 
 asimismo tendrá un croquis actualizado y una sección para facilitar encontrar el cubículo de algún profesor en específico. 
 
-#Funcionalidades principales.
+Funcionalidades principales.
   -Mapa satelital
   -Mapa interactivo
   -Directorio
   -Funcion de busqueda
   -Tarjeta descriptiva.
 
-#Stack tecnológico seleccionado.
+Stack tecnológico seleccionado.
 Supabase
 React Native
 TypeScrip
 
-#Arquitectura del sistema.
+Arquitectura del sistema.
 Se selecciono una arquitectura de monolito 
 
-#Integrantes y sus usuarios de GitHub.
+Integrantes y sus usuarios de GitHub.
 
 Lopez Moreno Jesus Adan - 2200407 - JesusAdanLopezMoreno
 Alendar Diego Emanuel Jesus - 2203418 - AlegoCo
