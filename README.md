@@ -36,6 +36,7 @@ Supabase
 React Native
 
 TypeScrip
+ViroReact
 
 #Arquitectura del sistema.
 
