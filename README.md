@@ -43,6 +43,19 @@ ViroReact
 
 Se selecciono una arquitectura de monolito 
 
+## Estructura del proyecto
+
+```
+cimaps/
+├── app/          # Pantallas de la aplicación
+├── src/          # Componentes, servicios y lógica
+├── assets/       # Imágenes e íconos
+├── supabase/     # Configuración de la base de datos
+├── docs/         # Diagramas y documentación
+└── README.md
+```
+
+> La estructura se irá actualizando conforme avance el desarrollo.
 #Integrantes y sus usuarios de GitHub.
 
 Lopez Moreno Jesus Adan - 2200407 - JesusAdanLopezMoreno
