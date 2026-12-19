@@ -43,7 +43,7 @@ ViroReact
 
 Se selecciono una arquitectura de monolito 
 
-## Estructura del proyecto
+## Estructura del proyecto.
 
 ```
 cimaps/
